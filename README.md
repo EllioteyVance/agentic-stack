@@ -616,3 +616,9 @@ agent-engineering community. Built with the hypothesis that
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=codejunkie99/agentic-stack&type=Date)](https://star-history.com/#codejunkie99/agentic-stack&Date)
+
+
+## ⭐ Support
+If this project saves your time, please star it.
+## 📄 License
+MIT
