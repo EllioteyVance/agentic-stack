@@ -636,3 +636,12 @@ MIT
 | **Controller** | HTTP endpoint handler |
 | **Persistence** | Database/storage concerns |
 | **Projection** | Optimized read model for specific queries |
+
+
+## 💡 Notes
+For research & learning only. Model outputs are not guaranteed correct.
+## 🤝 Contributing
+PRs for prompt optimization and bug fixes are welcome.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
